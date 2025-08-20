@@ -1,0 +1,35 @@
+# ===== Java / Maven =====
+*.class
+*.log
+hs_err_pid*
+/target/
+
+# ===== IDEs =====
+# IntelliJ
+.idea/
+*.iml
+out/
+# Eclipse
+.project
+.classpath
+.settings/
+.csettings/
+bin/
+# VS Code
+.vscode/
+
+# ===== SO =====
+.DS_Store
+Thumbs.db
+
+# ===== Spring Boot / Config =====
+# NÃO ignore application-*.properties (dev/prod podem ficar no repo)
+# Ignore apenas configs locais/secretas
+application-local.properties
+application-*.local.properties
+*.env
+.env
+.env.*
+
+# ===== Dados / Bancos locais =====
+/data/
